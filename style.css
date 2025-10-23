@@ -1,0 +1,111 @@
+/* Estilo base com azul escuro */
+body {
+  background-color: #0d1b2a; /* azul escuro profundo */
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header, footer {
+  background-color: #1b263b; /* azul escuro médio */
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+nav a, nav button {
+  color: #ffffff;
+  background-color: #415a77; /* azul acinzentado */
+  padding: 0.5rem 1rem;
+  border: none;
+  text-decoration: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+nav a:hover, nav button:hover {
+  background-color: #778da9; /* azul claro */
+}
+
+main {
+  padding: 1rem;
+}
+
+input, textarea, select {
+  background-color: #1b263b;
+  color: #e0e0e0;
+  border: 1px solid #415a77;
+  padding: 0.5rem;
+  border-radius: 4px;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+button {
+  background-color: #415a77;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #778da9;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+.card {
+  background-color: #1b263b;
+  border: 1px solid #415a77;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+#modo-escuro, #voltar-topo {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  margin: 5px;
+  background-color: #415a77;
+  color: #fff;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.imagens img {
+  width: 100%;
+  max-width: 300px;
+  margin: 0.5rem;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .imagens img {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel de Administração</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Painel de Administração</h1>
+<nav>
+  <button onclick="window.location.href='index.html'">Ver notícias</button>
+  <button onclick="logout()">Sair</button>
+</nav>
+    <p>Logado como: <span id="usuario-nome"></span></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Editar Título do Site</h2>
+      <form id="form-titulo-site">
+        <input type="text" id="titulo-site" placeholder="Título do site" required />
+        <button type="submit">Salvar Título</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Editar Destaque do Dia</h2>
+      <form id="form-destaque">
+        <input type="text" id="destaque-titulo" placeholder="Título do destaque" required />
+        <textarea id="destaque-resumo" placeholder="Resumo do destaque" required></textarea>
+        <input type="file" id="destaque-imagem" accept="image/*" />
+        <button type="submit">Salvar Destaque</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Editar Contato</h2>
+      <form id="form-contato">
+        <input type="email" id="email-contato" placeholder="Email de contato" required />
+        <input type="text" id="whatsapp-contato" placeholder="WhatsApp de contato" required />
+        <button type="submit">Salvar Contato</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Editar Galeria</h2>
+      <input type="file" id="galeria-imagens" multiple accept="image/*" />
+      <button onclick="salvarGaleria()">Salvar Galeria</button>
+    </section>
+
+    <section>
+      <h2>Publicar Nova Notícia</h2>
+      <form id="form-noticia">
+        <input type="text" id="titulo" placeholder="Título da notícia" required />
+        <textarea id="conteudo" placeholder="Conteúdo da notícia" required></textarea>
+        <input type="file" id="imagem" accept="image/*" />
+        <button type="submit">Publicar</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Notícias Publicadas</h2>
+      <div id="noticias-container"></div>
+    </section>
+
+    <button onclick="limparTudo()">🧹 Limpar todas as notícias</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Guaraniaçu News</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

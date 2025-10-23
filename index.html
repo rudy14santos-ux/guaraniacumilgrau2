@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guaraniaçu News</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="site-titulo">📰 GUARANIAÇU NEWS</h1>
+    <nav>
+      <a href="login.html">Área Administrativa</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <p id="contador">👥 Visitantes: <span id="visitas"></span></p>
+  </header>
+
+  <main>
+    <section class="destaque">
+      <h2>🗞️ Destaque do Dia</h2>
+      <div class="card">
+        <img src="" alt="Imagem destaque" />
+        <h3></h3>
+        <p></p>
+        <a href="#noticias-container" class="botao">Leia mais</a>
+      </div>
+    </section>
+
+    <section>
+      <input type="text" id="busca" placeholder="🔍 Buscar notícias..." oninput="buscarNoticias()" />
+    </section>
+
+    <section class="filtro">
+      <h2>Filtrar por categoria</h2>
+      <button onclick="filtrar('educacao')">Educação</button>
+      <button onclick="filtrar('saude')">Saúde</button>
+      <button onclick="filtrar('eventos')">Eventos</button>
+      <button onclick="filtrar('todas')">Todas</button>
+    </section>
+
+    <section>
+      <h2>📰 Últimas Notícias</h2>
+      <div id="noticias-container"></div>
+    </section>
+
+    <section id="galeria">
+      <h2>📷 Galeria de Imagens</h2>
+      <div id="galeria-dinamica" class="imagens"></div>
+    </section>
+
+    <section id="contato">
+      <h2>📞 Contato</h2>
+      <p>Email: contato@guaraniacunews.com.br</p>
+      <p>WhatsApp: (45) 99999-9999</p>
+    </section>
+  </main>
+
+  <button id="modo-escuro" onclick="alternarModo()">🌙 Alternar modo</button>
+  <button id="voltar-topo" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">⬆️ Topo</button>
+
+  <footer>
+    <p>&copy; 2025 Guaraniaçu News</p>
+    <p>Siga-nos:
+      <a href="https://facebook.com" target="_blank">Facebook</a> |
+      <a href="https://instagram.com" target="_blank">Instagram</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
